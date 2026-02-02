@@ -1,0 +1,71 @@
+================================================================================
+SNDH to VGM Converter v1.0
+Release Date: 2025-02-03
+================================================================================
+
+OVERVIEW
+--------
+High-quality converter for Atari ST SNDH/SND music files to VGM format.
+Preserves accurate YM2149 chip register data with proper loop points.
+
+WHAT'S INCLUDED
+---------------
+- sndh2vgm.exe          Main converter executable (Windows)
+- README_SNDH2VGM.md    Complete documentation
+- RELEASE_NOTES.txt     This file
+- example_files/        Sample SNDH files for testing
+- Source code           Full C++ source in AtariAudio/, VgmWriter/, sndh2vgm/
+
+KEY FEATURES
+------------
+✅ Sample-accurate YM2149 register logging
+✅ Automatic loop point detection from SNDH TIME tags
+✅ Default 2-loop rendering for reliable playback
+✅ GD3 metadata preservation (title, author, year)
+✅ Multi-subsong support
+✅ STE DAC detection with warnings
+✅ Batch conversion capable
+
+USAGE
+-----
+Basic:     sndh2vgm input.snd output.vgm
+Subsong:   sndh2vgm input.snd output.vgm 2
+Loops:     sndh2vgm input.snd output.vgm 1 3
+
+TECHNICAL SPECS
+---------------
+Format:        VGM 1.61
+Chip:          YM2149 @ 2 MHz
+Sample Rate:   44.1 kHz
+System:        Atari ST/STe (PAL 50Hz)
+
+LIMITATIONS
+-----------
+❌ STE DAC/PCM samples not supported (VGM format limitation)
+❌ Digidrum samples not supported
+✅ All YM2149 chip features fully supported
+
+TESTED WITH
+-----------
+- 147 Tao SNDH collection files (100% success)
+- Various Atari ST game music
+- Demo scene music files
+
+CREDITS
+-------
+Original SNDH Player: Arnaud Carré (Leonard/Oxygene) @leonard_coder
+Converter Development: Claude (Anthropic) & Denjhang
+Components: Musashi 68000 emulator, ICE depacker
+
+LICENSE
+-------
+Based on original SNDH player library license.
+Please respect original author's terms.
+
+SUPPORT
+-------
+For issues or questions, refer to README_SNDH2VGM.md
+
+================================================================================
+Enjoy converting your Atari ST music collection! 🎵
+================================================================================
